@@ -1,0 +1,6 @@
+name: PassivePlayers
+version: 1.0
+main: me.daniel.passiveplayers.PassivePlayers
+api-version: 1.21
+author: Daniel
+description: Desactiva completamente el PvP entre jugadores

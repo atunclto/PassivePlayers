@@ -1,0 +1,4 @@
+# Mundos donde el PvP estará DESACTIVADO
+allowed-worlds:
+  - survival
+  - spawn
